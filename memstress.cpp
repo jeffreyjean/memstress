@@ -14,9 +14,9 @@
 #include <chrono>
 
 struct Options {
-    size_t allocMB = 4096;   // memory size
+    size_t allocMB = 65536;   // default to 64 GB memory stress size
     size_t allocReserve = 256;// minimal physical reserved
-    int threads = 0;         // 0 = auto
+    int threads = 0;          // 0 = auto
     int seconds = 300;
 };
 
