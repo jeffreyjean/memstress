@@ -49,3 +49,5 @@ memstress/ARM64/Release/memstress.tlog/link.write.1.tlog
 memstress/ARM64/Release/memstress.tlog/memstress.lastbuildstate
 memstress/ARM64/Release/memstress.vcxproj.FileListAbsolute.txt
 memstress/ARM64/Release/vc143.pdb
+.vs/memstress/v17/Solution.VC.db
+ARM64/Release/memstress_errors.log
